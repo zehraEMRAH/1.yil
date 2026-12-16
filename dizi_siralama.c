@@ -4,12 +4,12 @@ void siralama();
 void siralamaYazdir();
 void BKsiralamaYazdir();
 int dizi[10];
-int x=0;
+int i=0;
 
 int main()
 {
     printf(" 10 dizi elemani girin=\n");
-    for(int i=0;i<10;i++){
+    for( i=0;i<10;i++){
         scanf("%d",&dizi[i]);
     }
     printf("girdiginiz dizi\n");
@@ -23,7 +23,8 @@ int main()
    return 0;
 }
 void siralama(){
-  for(int i=0;i<10;i++){
+    int x=0;
+  for(i=0;i<10;i++){
     for(int j=i+1;j<10;j++){
         if(dizi[i]>dizi[j]){
           x=dizi[i];
@@ -34,13 +35,13 @@ void siralama(){
   }
 }
 void siralamaYazdir(){
-  for(int i=0;i<10;i++){
+  for(i=0;i<10;i++){
     printf("%d\t",dizi[i]);
   }
   printf("\n\n");
 }
 void BKsiralamaYazdir(){
-  for(int i=9;i>=0;i--){
+  for( i=9;i>=0;i--){
     printf("%d\t",dizi[i]);
   }
   printf("\n\n");
